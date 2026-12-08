@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Caroline Amorim · Psicóloga Clínica</title>
-<meta name="description" content="Caroline Amorim, psicóloga clínica em Curitiba/PR. Psicoterapia individual para adultos, presencial e online, com foco em TEA, TDAH, AH/SD, ansiedade e depressão.">
+<title>Caroline Amorim: Psicóloga em Curitiba | Autismo, TDAH e AH/SD</title>
+<meta name="description" content="Caroline Amorim, psicóloga (CRP 08/48205) no Centro Cívico, Curitiba/PR. Psicoterapia para adultos, presencial e online, com foco em autismo (TEA), TDAH e AH/SD.">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/images/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Allura&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Didact+Gothic&display=swap" rel="stylesheet">
 <style>
 :root{--v:#7B2D35;--m:#1F2A44;--a:#D9A382;--o:#737552;--s:#A3A585;--l:#EAE2D8;--w:#F2F0EC;--t:#726866}
@@ -33,7 +36,20 @@ header{position:sticky;top:0;z-index:20;background:rgba(242,240,236,.92);backdro
 .logo .al{font-size:19px}
 nav{display:flex;gap:28px;font-size:14px;letter-spacing:.05em}
 nav a:hover{color:var(--v)}
-@media(max-width:860px){nav{display:none}}
+.menu-btn{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;align-items:center;justify-content:center;color:var(--m)}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:24px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .25s,background .25s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:860px){
+  .menu-btn{display:flex}
+  nav{display:none;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:var(--w);border-bottom:1px solid #e3dbd0;box-shadow:0 12px 24px rgba(0,0,0,.08);padding:8px 22px 16px;font-size:16px}
+  nav.open{display:flex}
+  nav a{padding:14px 0;border-bottom:1px solid #ece5db}
+  nav a:last-child{border-bottom:0}
+}
 
 /* início */
 .hero{background:var(--l);position:relative;overflow:hidden;padding:clamp(56px,8vw,96px) 0}
@@ -42,6 +58,8 @@ nav a:hover{color:var(--v)}
 .hero .who span{font-family:'Allura',cursive;font-size:30px;color:var(--v);margin-left:4px}
 .hero h1{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:clamp(34px,5vw,54px);line-height:1.12;margin:20px 0 20px;color:var(--v)}
 .hero p{max-width:520px;font-size:17.5px}
+.hero .sub{margin-top:6px;font-size:15px;letter-spacing:.04em;color:var(--m)}
+.crp{display:inline-block;margin-top:8px;font-size:12px;letter-spacing:.25em;color:var(--v)}
 .hero .ctas{margin-top:30px}
 .arch{aspect-ratio:4/5;border-radius:240px 240px 12px 12px;background:var(--s)}
 @media(max-width:860px){.hero .grid{grid-template-columns:1fr}.arch{max-width:360px;margin:0 auto;width:100%}}
@@ -67,10 +85,10 @@ nav a:hover{color:var(--v)}
 .areas .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:34px;position:relative}
 .areas ol{list-style:none;counter-reset:n}
 .areas li{counter-increment:n;padding:11px 0;border-bottom:1px solid rgba(234,226,216,.2);display:flex;gap:14px}
-.areas li::before{content:counter(n,decimal-leading-zero);color:var(--a);font-size:12px;padding-top:3px}
+.areas li::before{content:counter(n,decimal-leading-zero);color:#E6BD9F;font-size:12px;padding-top:3px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{border:1px solid rgba(234,226,216,.4);border-radius:30px;padding:7px 14px;font-size:13.5px}
-.areas .lb{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--a);margin-bottom:10px}
+.areas .lb{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#E6BD9F;margin-bottom:10px}
 @media(max-width:760px){.areas .cols{grid-template-columns:1fr;gap:30px}}
 
 .sobre{background:var(--l)}
@@ -79,6 +97,8 @@ nav a:hover{color:var(--v)}
 .sobre .ph img{object-position:center top}
 .sobre p+p{margin-top:16px}
 .sobre b{color:var(--v);font-weight:700}
+.sobre .crp{margin:0 0 20px}
+.mid-cta{margin-top:28px}
 @media(max-width:860px){.sobre .grid{grid-template-columns:1fr}.sobre .ph{order:-1;max-width:380px;width:100%}}
 
 details{border-bottom:1px solid #d8cfc4;padding:20px 0}
@@ -93,7 +113,7 @@ details b{color:var(--v)}
 .cta h2 i{color:var(--v)}
 .cta .petal{position:absolute;width:200px;height:200px;opacity:.22;color:var(--v)}
 
-footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(64px,9vw,110px)}
+footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64px,9vw,110px)}
 .ft{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px}
 .ft .gd{font-size:26px;line-height:1}
 .ft .al{font-size:26px}
@@ -101,8 +121,10 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
 .ft ul{list-style:none;display:grid;gap:9px}
 .ft li{display:flex;gap:10px;align-items:flex-start}
 .ft li svg{width:16px;height:16px;flex:none;margin-top:3px}
-.ft .lb{font-size:11px;letter-spacing:.3em;text-transform:uppercase;opacity:.8;margin-bottom:12px}
-.copy{border-top:1px solid rgba(234,226,216,.25);margin-top:40px;padding-top:20px;font-size:12.5px;opacity:.8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.ft a{text-decoration:underline;text-decoration-color:rgba(234,226,216,.4);text-underline-offset:3px}
+.ft a:hover{text-decoration-color:currentColor}
+.ft .lb{font-size:11px;letter-spacing:.3em;text-transform:uppercase;opacity:.9;margin-bottom:12px}
+.copy{border-top:1px solid rgba(234,226,216,.25);margin-top:40px;padding-top:20px;font-size:12.5px;opacity:.9;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:760px){.ft{grid-template-columns:1fr}}
 
 .wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:var(--v);color:var(--l);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:30}
@@ -129,10 +151,13 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
 
 <header>
   <div class="wrap hd">
-    <a href="#inicio" class="logo"><svg><use href="#l3"/></svg><div><div class="gd">Caroline Amorim</div><div class="al">Psicóloga</div></div></a>
-    <nav><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre mim</a><a href="#duvidas">Dúvidas frequentes</a><a href="#contato">Contato</a></nav>
+    <a href="#inicio" class="logo" aria-label="Caroline Amorim, Psicóloga: voltar ao início"><svg aria-hidden="true"><use href="#l3"/></svg><div><div class="gd">Caroline Amorim</div><div class="al">Psicóloga</div></div></a>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav id="menu" aria-label="Menu principal"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre mim</a><a href="#duvidas">Dúvidas frequentes</a><a href="#contato">Contato</a></nav>
   </div>
 </header>
+
+<main>
 
 <!-- INÍCIO -->
 <section class="hero" id="inicio">
@@ -140,11 +165,13 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
   <div class="wrap grid">
     <div class="fade">
       <div class="who">Caroline Amorim <span>– Psicóloga Clínica</span></div>
+      <div class="sub">Psicoterapia para adultos · Online e presencial em Curitiba</div>
+      <div class="crp">CRP 08/48205</div>
       <h1>"O sofrimento humano só é intolerável quando ninguém cuida."</h1>
       <p>Um espaço seguro para explorar sua história, (re)encontrar-se e desenvolver ferramentas práticas para viver com mais presença.</p>
-      <div class="ctas"><a class="btn" href="https://wa.me/5541998654031" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
+      <div class="ctas"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
     </div>
-    <div class="ph arch fade"><img src="assets/images/pictures/foto1.jpg" alt="Caroline Amorim, psicóloga clínica"></div>
+    <div class="ph arch fade"><img src="assets/images/pictures/foto1.jpg" alt="Caroline Amorim, psicóloga em Curitiba"></div>
   </div>
 </section>
 
@@ -162,7 +189,7 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
 <section class="serv" id="servicos">
   <div class="wrap">
     <div class="grid">
-      <div class="ph fade"><img src="assets/images/pictures/foto2.jpg" alt="Caroline Amorim" loading="lazy"></div>
+      <div class="ph fade"><img src="assets/images/pictures/foto2.jpg" alt="Caroline Amorim, psicóloga clínica em Curitiba, atendimento presencial e online" loading="lazy"></div>
       <div class="fade">
         <div class="kick">Serviços</div>
         <h2 style="margin-top:10px">Como posso te <i>acompanhar</i></h2>
@@ -172,12 +199,13 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
           <div class="c"><svg><use href="#i-globe"/></svg><div class="kick">Destinado a</div><p>Pessoas que falam português e residem no Brasil ou no exterior</p></div>
           <div class="c"><svg><use href="#i-place"/></svg><div class="kick">Modalidade</div><p>Online e Presencial em Curitiba/PR</p></div>
         </div>
+        <div class="mid-cta"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Agende pelo WhatsApp</a></div>
       </div>
     </div>
 
     <div class="areas fade">
       <svg style="position:absolute;right:-80px;bottom:-80px;width:340px;height:340px;opacity:.08;color:var(--l)"><use href="#l3"/></svg>
-      <h3>Áreas &amp; temas<span>de atendimento</span></h3>
+      <h3>Áreas &amp; temas <span>de atendimento</span></h3>
       <div class="cols">
         <div><div class="lb">Demandas</div>
           <ol>
@@ -186,7 +214,6 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
             <li>TEA – Transtorno do Espectro Autista</li>
             <li>Transtorno de Déficit de Atenção e Hiperatividade – TDAH</li>
             <li>Altas Habilidades/Superdotação – AH/SD</li>
-            <li>Entre outros</li>
           </ol>
         </div>
         <div><div class="lb">Temas</div>
@@ -203,13 +230,15 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
 <section class="sobre" id="sobre">
   <div class="wrap grid">
     <div class="fade">
-      <h2 style="margin-bottom:22px">Sobre <i>mim</i></h2>
+      <h2 style="margin-bottom:10px">Sobre <i>mim</i></h2>
+      <div class="crp">Caroline Amorim · CRP 08/48205</div>
       <p>Sou psicóloga, com atuação clínica e foco em atendimento de adultos, especialmente em casos relacionados a <b>Autismo (TEA), TDAH, Altas Habilidades/Superdotação (AH/SD), dupla excepcionalidade, transtornos de ansiedade e transtornos depressivos</b>.</p>
       <p>Busco me manter atualizada com as pesquisas e inovações da área. Meu compromisso é oferecer um atendimento ético, acolhedor, fundamentado em evidências científicas e sem julgamentos. Como cada pessoa é única, o atendimento é cuidadosamente adaptado às suas necessidades, ao seu ritmo e ao seu contexto.</p>
       <p>Atualmente, <b>trabalho com psicoterapia, especialmente com pessoas neurodivergentes</b>, tanto presencial (em Curitiba/PR) quanto online.</p>
       <p>Antes da Psicologia, me formei em Administração e atuei por 15 anos em áreas administrativas e de Recursos Humanos. Essa experiência me proporcionou uma compreensão mais refinada das dinâmicas de trabalho e das organizações, o que contribui para o cuidado de demandas ligadas à carreira e às relações profissionais.</p>
+      <div class="mid-cta"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
     </div>
-    <div class="ph fade"><img src="assets/images/pictures/foto3.jpg" alt="Retrato de Caroline Amorim" loading="lazy"></div>
+    <div class="ph fade"><img src="assets/images/pictures/foto3.jpg" alt="Retrato de Caroline Amorim, psicóloga em Curitiba" loading="lazy"></div>
   </div>
 </section>
 
@@ -217,7 +246,7 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
 <section id="duvidas">
   <div class="wrap">
     <h2 style="margin-bottom:20px">Dúvidas <i>frequentes</i></h2>
-    <details open><summary>Como funciona a primeira sessão?</summary><p>A primeira sessão é um momento inicial de acolhimento, escuta e compreensão da sua demanda. É o espaço para conhecer a sua história, entender as dificuldades que você está enfrentando, alinhar expectativas e esclarecer dúvidas sobre o processo terapêutico. <b>A partir desse primeiro contato, começamos a construir juntos os objetivos da terapia.</b></p></details>
+    <details><summary>Como funciona a primeira sessão?</summary><p>A primeira sessão é um momento inicial de acolhimento, escuta e compreensão da sua demanda. É o espaço para conhecer a sua história, entender as dificuldades que você está enfrentando, alinhar expectativas e esclarecer dúvidas sobre o processo terapêutico. <b>A partir desse primeiro contato, começamos a construir juntos os objetivos da terapia.</b></p></details>
     <details><summary>Quanto tempo dura o processo terapêutico?</summary><p>Não existe um tempo fixo — depende dos seus objetivos e do seu ritmo. A terapia comportamental é prática e focada, e ao longo do processo avaliamos juntos a evolução.</p></details>
     <details><summary>Como funciona o pagamento? A primeira sessão é paga?</summary><p>A primeira sessão pode ser paga de forma avulsa, permitindo que você tenha um contato inicial com o meu trabalho e saiba como irei conduzir o seu acompanhamento com base no que trouxer nessa primeira sessão. Decidindo continuar com o processo de psicoterapia, o pagamento passa a ser feito de forma mensal, com os horários reservados para você. Para consultar valores e disponibilidade de horários, basta entrar em contato via WhatsApp.</p></details>
   </div>
@@ -230,10 +259,12 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
       <svg class="petal" style="left:-40px;top:-40px;transform:rotate(-30deg)"><use href="#petal"/></svg>
       <svg class="petal" style="right:-50px;bottom:-60px;transform:rotate(150deg)"><use href="#petal"/></svg>
       <h2>O primeiro passo pode ser <i>agora</i></h2>
-      <a class="btn" href="https://wa.me/5541998654031" style="background:var(--v);color:var(--l);margin-top:28px"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a>
+      <a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener" style="background:var(--v);color:var(--l);margin-top:28px"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a>
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- RODAPÉ -->
 <footer>
@@ -246,24 +277,29 @@ footer{background:var(--o);color:var(--l);padding:56px 0 30px;margin-top:clamp(6
       </div>
       <div><div class="lb">Contato</div>
         <ul>
-          <li><svg><use href="#i-wa"/></svg>(41) 99865-4031</li>
-          <li><svg><use href="#i-mail"/></svg>contato@carolineamorim.com.br</li>
-          <li><svg><use href="#i-ig"/></svg>@carolineamorimpsi</li>
+          <li><svg><use href="#i-wa"/></svg><a href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">(41) 99865-4031</a></li>
+          <li><svg><use href="#i-mail"/></svg><a href="mailto:contato@carolineamorim.com.br">contato@carolineamorim.com.br</a></li>
+          <li><svg><use href="#i-ig"/></svg><a href="https://www.instagram.com/carolineamorimpsi/" target="_blank" rel="noopener">@carolineamorimpsi</a></li>
         </ul>
       </div>
       <div><div class="lb">Consultório</div>
-        <ul><li><svg><use href="#i-pin"/></svg>Av. Cândido de Abreu, 427<br>Centro Cívico · Curitiba/PR</li></ul>
+        <ul><li><svg><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Caroline%20Amorim%20Psic%C3%B3loga&amp;query_place_id=ChIJD253RSHl3JQRF4G7WQk4tP4" target="_blank" rel="noopener">Avenida Cândido de Abreu, 70<br>Centro Cívico · Curitiba/PR</a></li></ul>
       </div>
     </div>
-    <div class="copy"><span>© 2026 Caroline Amorim · Psicóloga Clínica</span><span>Curitiba/PR</span></div>
+    <div class="copy"><span>© Caroline Amorim · Psicóloga Clínica</span><span>Curitiba/PR</span></div>
   </div>
 </footer>
 
-<a class="wa" href="https://wa.me/5541998654031" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<a class="wa" aria-label="Fale comigo no WhatsApp" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg></a>
 
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+const mb=document.querySelector('.menu-btn'),nv=document.getElementById('menu');
+const setMenu=o=>{nv.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');};
+mb.addEventListener('click',()=>setMenu(!nv.classList.contains('open')));
+nv.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
 </script>
 </body>
 </html>
