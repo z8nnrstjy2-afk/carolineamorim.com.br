@@ -82,7 +82,9 @@ nav a:hover{color:var(--v)}
 .intro .txt>div p,.sobre .grid>div>p,details p{text-align:justify;text-justify:inter-word;hyphens:none;-webkit-hyphens:none}
 @media(max-width:520px){.intro .txt>div p,.sobre .grid>div>p,details p{font-size:16px}}
 
-.serv{background:#fff}
+.serv{background:var(--w)}
+.serv .c{background:#fff}
+.intro{background:#D3D4C2}
 .serv .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
 .serv .ph{aspect-ratio:3/4;border-radius:0;background:var(--a)}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
@@ -105,13 +107,15 @@ nav a:hover{color:var(--v)}
 .areas .lb{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#E6BD9F;margin-bottom:10px}
 @media(max-width:760px){.areas .cols{grid-template-columns:1fr;gap:30px}}
 
-.sobre{background:var(--l)}
+.sobre{background:var(--m);color:var(--l)}
+.sobre h2 i{color:var(--a)}
 .sobre .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
 .sobre .ph{aspect-ratio:4/5;border-radius:0;background:var(--o)}
 .sobre .ph img{object-position:center top}
 .sobre p+p{margin-top:16px}
-.sobre b{color:var(--v);font-weight:700}
-.sobre .crp{margin:0 0 20px}
+.sobre b{color:var(--a);font-weight:700}
+.sobre .crp{margin:0 0 20px;color:var(--a)}
+.sobre .btn{background:var(--a)!important;color:var(--m)!important}
 .mid-cta{margin-top:28px}
 @media(max-width:860px){.sobre .grid{grid-template-columns:1fr}.sobre .ph{order:-1;max-width:380px;width:100%}}
 
@@ -183,7 +187,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
       <div class="crp">CRP 08/48205</div>
       <h1>Psicoterapia para adultos</h1>
       <ul class="pts">
-        <li>Foco em autismo (TEA), TDAH e AH/SD</li>
+        <li>Foco em autismo (TEA), TDAH e Altas Habilidades/Superdotação (AH/SD)</li>
         <li>On-line e presencial em Curitiba/PR</li>
         <li>Um processo construído com você e para você</li>
       </ul>
