@@ -68,7 +68,18 @@ nav a:hover{color:var(--v)}
 .hero .ctas{margin-top:34px}
 .arch{aspect-ratio:4/5;border-radius:0;background:var(--s);width:100%;max-width:420px;justify-self:end}
 .arch img{height:130%;top:-16%;bottom:auto;object-position:center top}
-@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.arch{max-width:360px;margin:0 auto;width:100%}}
+@media(max-width:860px){
+  .hero{padding:20px 0 28px}
+  .hero .grid{grid-template-columns:1fr;gap:18px}
+  .arch{order:-1;width:min(100%,270px);max-width:none;margin:0 auto;aspect-ratio:1/1;justify-self:center}
+  .arch img{height:100%;top:0;object-fit:cover;object-position:center 54%}
+  .hero .who{font-size:18px}.hero .who span{font-size:24px}
+  .crp{margin-top:2px}
+  .hero h1{font-size:29px;margin:10px 0 12px;white-space:nowrap}
+  .hero .pts{gap:6px}.hero .pts li{font-size:15px}
+  .hero .quote{margin-top:16px;font-size:17px}
+  .hero .ctas{margin-top:18px}
+}
 
 
 .intro .txt{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
