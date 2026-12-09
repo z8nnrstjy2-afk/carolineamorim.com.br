@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Caroline Amorim: Psicóloga em Curitiba | Autismo, TDAH e AH/SD</title>
+<title>Psicóloga em Curitiba e Online | TEA, TDAH e AH/SD | Caroline Amorim</title>
 <meta name="description" content="Caroline Amorim, psicóloga (CRP 08/48205) no Centro Cívico, Curitiba/PR. Psicoterapia para adultos, presencial e online, com foco em autismo (TEA), TDAH e AH/SD.">
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/images/favicon-48.png" sizes="48x48" type="image/png">
@@ -52,25 +52,39 @@ nav a:hover{color:var(--v)}
 }
 
 /* início */
-.hero{background:var(--l);position:relative;overflow:hidden;padding:clamp(56px,8vw,96px) 0}
-.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero .who{font-family:'Gilda Display',serif;font-size:20px;color:var(--m)}
-.hero .who span{font-family:'Allura',cursive;font-size:30px;color:var(--v);margin-left:4px}
-.hero h1{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:clamp(34px,5vw,54px);line-height:1.12;margin:20px 0 20px;color:var(--v)}
+.hero{background:var(--l);position:relative;overflow:hidden;padding:clamp(40px,5vw,64px) 0}
+.hero .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.hero .who{font-family:'Gilda Display',serif;font-size:22px;color:var(--m)}
+.hero .who span{font-family:'Allura',cursive;font-size:30px;color:var(--v);margin-left:4px;white-space:nowrap}
+.hero h1{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:clamp(34px,4.2vw,54px);line-height:1.1;margin:22px 0 22px;color:var(--v)}
+@media(min-width:861px){.hero h1{white-space:nowrap}}
 .hero p{max-width:520px;font-size:17.5px}
 .hero .sub{margin-top:6px;font-size:15px;letter-spacing:.04em;color:var(--m)}
 .crp{display:inline-block;margin-top:8px;font-size:12px;letter-spacing:.25em;color:var(--v)}
-.hero .ctas{margin-top:30px}
-.arch{aspect-ratio:4/5;border-radius:240px 240px 12px 12px;background:var(--s)}
+.hero .pts{list-style:none;display:grid;gap:10px;margin:4px 0 0;max-width:580px}
+.hero .pts li{position:relative;padding-left:20px;font-size:17px;line-height:1.4}
+.hero .pts li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--v)}
+.hero .quote{margin-top:30px;font-family:'Playfair Display',serif;font-style:normal;font-size:clamp(19px,1.8vw,23px);line-height:1.4;color:var(--m);max-width:520px}
+.hero .ctas{margin-top:34px}
+.arch{aspect-ratio:4/5;border-radius:0;background:var(--s);width:100%;max-width:420px;justify-self:end}
+.arch img{height:130%;top:-16%;bottom:auto;object-position:center top}
 @media(max-width:860px){.hero .grid{grid-template-columns:1fr}.arch{max-width:360px;margin:0 auto;width:100%}}
 
-.intro .txt{max-width:780px;margin:0 auto;position:relative}
+
+.intro .txt{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.intro .txt .lead{margin:0;font-size:clamp(22px,2.6vw,28px)}
+@media(min-width:1000px){.intro .txt .lead{font-size:25px;text-align:justify;hyphens:none;-webkit-hyphens:none}}
+@media(max-width:860px){.intro .txt{grid-template-columns:1fr;gap:22px}}
+.intro .txt>svg{left:-95px!important;top:-70px!important}
 .intro p{font-size:17.5px}
+.intro .lead{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(22px,2.6vw,28px);line-height:1.35;color:var(--v);margin-bottom:26px}
 .intro p+p{margin-top:18px}
+.intro .txt>div p,.sobre .grid>div>p,details p{text-align:justify;text-justify:inter-word;hyphens:none;-webkit-hyphens:none}
+@media(max-width:520px){.intro .txt>div p,.sobre .grid>div>p,details p{font-size:16px}}
 
 .serv{background:#fff}
 .serv .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
-.serv .ph{aspect-ratio:3/4;border-radius:12px;background:var(--a)}
+.serv .ph{aspect-ratio:3/4;border-radius:0;background:var(--a)}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
 .c{background:var(--w);border:1px solid #e3dbd0;border-radius:12px;padding:20px}
 .c svg{width:24px;height:24px;color:var(--v)}
@@ -93,7 +107,7 @@ nav a:hover{color:var(--v)}
 
 .sobre{background:var(--l)}
 .sobre .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
-.sobre .ph{aspect-ratio:4/5;border-radius:12px 240px 12px 12px;background:var(--o)}
+.sobre .ph{aspect-ratio:4/5;border-radius:0;background:var(--o)}
 .sobre .ph img{object-position:center top}
 .sobre p+p{margin-top:16px}
 .sobre b{color:var(--v);font-weight:700}
@@ -140,6 +154,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
   <symbol id="l3" viewBox="0 0 200 200"><use href="#lp" width="200" height="200"/><path d="M56 136 C82 145 118 145 144 136" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
   <symbol id="petal" viewBox="0 0 200 200"><path d="M100 10 C150 70 150 140 100 190 C50 140 50 70 100 10 Z M100 40 C92 90 92 140 100 180" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M3.6 20.4l1.3-4.1A8.6 8.6 0 1 1 8 19.3z"/><path fill="currentColor" d="M8.9 7.9c.3-.6 1-.6 1.3 0l.8 1.6c.1.3.1.6-.2.8l-.5.6c.5 1.1 1.4 2 2.6 2.6l.5-.5c.2-.3.6-.3.8-.2l1.6.8c.6.3.5 1-.1 1.3-1 .6-2.3.4-3.8-.5a8.4 8.4 0 0 1-2.6-2.6c-.9-1.5-1.1-2.8-.4-3.9z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16.2 9.5"/></g></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 1.8a7.4 7.4 0 0 0-7.4 7.4c0 5.4 7.4 13 7.4 13s7.4-7.6 7.4-13A7.4 7.4 0 0 0 12 1.8zm0 10.3a2.9 2.9 0 1 1 0-5.8 2.9 2.9 0 0 1 0 5.8z"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor"/></g></symbol>
@@ -165,10 +180,14 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
   <div class="wrap grid">
     <div class="fade">
       <div class="who">Caroline Amorim <span>– Psicóloga Clínica</span></div>
-      <div class="sub">Psicoterapia para adultos · Online e presencial em Curitiba</div>
       <div class="crp">CRP 08/48205</div>
-      <h1>"O sofrimento humano só é intolerável quando ninguém cuida."</h1>
-      <p>Um espaço seguro para explorar sua história, (re)encontrar-se e desenvolver ferramentas práticas para viver com mais presença.</p>
+      <h1>Psicoterapia para adultos</h1>
+      <ul class="pts">
+        <li>Foco em autismo (TEA), TDAH e AH/SD</li>
+        <li>On-line e presencial em Curitiba/PR</li>
+        <li>Um processo construído com você e para você</li>
+      </ul>
+      <blockquote class="quote">"O sofrimento humano só é intolerável quando ninguém cuida."</blockquote>
       <div class="ctas"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
     </div>
     <div class="ph arch fade"><img src="assets/images/pictures/foto1.jpg" alt="Caroline Amorim, psicóloga em Curitiba"></div>
@@ -179,8 +198,11 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
   <div class="wrap">
     <div class="txt fade">
       <svg style="position:absolute;left:-60px;top:-40px;width:120px;height:120px;opacity:.18;color:var(--v);transform:rotate(-25deg)"><use href="#petal"/></svg>
+      <p class="lead">Um espaço seguro para explorar sua história, (re)encontrar-se e desenvolver ferramentas práticas para viver com mais presença.</p>
+      <div>
       <p>É possível aprender a viver melhor, de uma forma mais leve e sem tanto custo emocional. Meu papel é construir com você um caminho que conduza a uma vida com mais autonomia, equilibrada e tranquila, na qual seja possível ampliar a flexibilidade diante das dificuldades, usufruir do bem-estar que a vida pode proporcionar e, ao mesmo tempo, afastar-se do sofrimento.</p>
       <p>Para isso, quero conhecer você para além da dificuldade que trouxe você à terapia: sua história, suas relações e aquilo que tem importância na sua vida. É a partir dessa compreensão que trabalharemos para construir uma vida mais significativa.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -189,7 +211,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
 <section class="serv" id="servicos">
   <div class="wrap">
     <div class="grid">
-      <div class="ph fade"><img src="assets/images/pictures/foto2.jpg" alt="Caroline Amorim, psicóloga clínica em Curitiba, atendimento presencial e online" loading="lazy"></div>
+      <div class="ph fade"><img src="assets/images/pictures/foto2.jpg" alt="Caroline Amorim, psicóloga clínica em Curitiba, atendimento presencial e on-line" loading="lazy"></div>
       <div class="fade">
         <div class="kick">Serviços</div>
         <h2 style="margin-top:10px">Como posso te <i>acompanhar</i></h2>
@@ -197,7 +219,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
           <div class="c"><svg><use href="#i-user"/></svg><div class="kick">Atendimento</div><p>Psicoterapia individual</p></div>
           <div class="c"><svg><use href="#i-users"/></svg><div class="kick">Público</div><p>Pessoas acima de 18 anos</p></div>
           <div class="c"><svg><use href="#i-globe"/></svg><div class="kick">Destinado a</div><p>Pessoas que falam português e residem no Brasil ou no exterior</p></div>
-          <div class="c"><svg><use href="#i-place"/></svg><div class="kick">Modalidade</div><p>Online e Presencial em Curitiba/PR</p></div>
+          <div class="c"><svg><use href="#i-place"/></svg><div class="kick">Modalidade</div><p>On-line e Presencial em Curitiba/PR</p></div>
         </div>
         <div class="mid-cta"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Agende pelo WhatsApp</a></div>
       </div>
@@ -234,7 +256,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
       <div class="crp">Caroline Amorim · CRP 08/48205</div>
       <p>Sou psicóloga, com atuação clínica e foco em atendimento de adultos, especialmente em casos relacionados a <b>Autismo (TEA), TDAH, Altas Habilidades/Superdotação (AH/SD), dupla excepcionalidade, transtornos de ansiedade e transtornos depressivos</b>.</p>
       <p>Busco me manter atualizada com as pesquisas e inovações da área. Meu compromisso é oferecer um atendimento ético, acolhedor, fundamentado em evidências científicas e sem julgamentos. Como cada pessoa é única, o atendimento é cuidadosamente adaptado às suas necessidades, ao seu ritmo e ao seu contexto.</p>
-      <p>Atualmente, <b>trabalho com psicoterapia, especialmente com pessoas neurodivergentes</b>, tanto presencial (em Curitiba/PR) quanto online.</p>
+      <p>Atualmente, <b>trabalho com psicoterapia, especialmente com pessoas neurodivergentes</b>, tanto presencial (em Curitiba/PR) quanto on-line.</p>
       <p>Antes da Psicologia, me formei em Administração e atuei por 15 anos em áreas administrativas e de Recursos Humanos. Essa experiência me proporcionou uma compreensão mais refinada das dinâmicas de trabalho e das organizações, o que contribui para o cuidado de demandas ligadas à carreira e às relações profissionais.</p>
       <div class="mid-cta"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
     </div>
@@ -272,7 +294,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
     <div class="ft">
       <div>
         <div style="display:flex;align-items:center;gap:8px"><svg style="width:52px;height:52px;color:var(--l)"><use href="#l3"/></svg><div><div class="gd">Caroline Amorim</div><div class="al">Psicóloga</div></div></div>
-        <p style="margin-top:16px;max-width:320px">Um espaço de escuta, cuidado e acolhimento para adultos, presencial e online.</p>
+        <p style="margin-top:16px;max-width:320px">Um espaço de escuta, cuidado e acolhimento para adultos, presencial e on-line.</p>
         <p style="margin-top:10px;font-size:12.5px;letter-spacing:.25em">CRP 08/48205</p>
       </div>
       <div><div class="lb">Contato</div>
