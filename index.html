@@ -34,6 +34,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(242,240,236,.92);backdro
 .logo svg{width:44px;height:44px}
 .logo .gd{font-size:21px;line-height:1;color:var(--m)}
 .logo .al{font-size:19px}
+.logo .mob,.logo .hcrp{display:none}
+@media(max-width:860px){.logo .mob{display:inline}.logo .hcrp{display:block;font-size:9.5px;letter-spacing:.22em;color:var(--m);margin-top:3px}}
 nav{display:flex;gap:28px;font-size:14px;letter-spacing:.05em}
 nav a:hover{color:var(--v)}
 .menu-btn{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;align-items:center;justify-content:center;color:var(--m)}
@@ -73,9 +75,8 @@ nav a:hover{color:var(--v)}
   .hero .grid{grid-template-columns:1fr;gap:18px}
   .arch{order:-1;width:min(100%,270px);max-width:none;margin:0 auto;aspect-ratio:1/1;justify-self:center}
   .arch img{height:100%;top:0;object-fit:cover;object-position:center 54%}
-  .hero .who{font-size:18px}.hero .who span{font-size:24px}
-  .crp{margin-top:2px}
-  .hero h1{font-size:29px;margin:10px 0 12px;white-space:nowrap}
+  .hero .who,.hero .crp{display:none}
+  .hero h1{font-size:30px;margin:4px 0 12px;white-space:nowrap}
   .hero .pts{gap:6px}.hero .pts li{font-size:15px}
   .hero .quote{margin-top:16px;font-size:17px}
   .hero .ctas{margin-top:18px}
@@ -184,7 +185,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
 
 <header>
   <div class="wrap hd">
-    <a href="#inicio" class="logo" aria-label="Caroline Amorim, Psicóloga: voltar ao início"><svg aria-hidden="true"><use href="#l3"/></svg><div><div class="gd">Caroline Amorim</div><div class="al">Psicóloga</div></div></a>
+    <a href="#inicio" class="logo" aria-label="Caroline Amorim, Psicóloga: voltar ao início"><svg aria-hidden="true"><use href="#l3"/></svg><div><div class="gd">Caroline Amorim</div><div class="al">Psicóloga<span class="mob"> Clínica</span></div><div class="hcrp">CRP 08/48205</div></div></a>
     <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
     <nav id="menu" aria-label="Menu principal"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre mim</a><a href="#duvidas">Dúvidas frequentes</a><a href="#contato">Contato</a></nav>
   </div>
