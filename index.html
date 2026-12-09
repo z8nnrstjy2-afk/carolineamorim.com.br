@@ -148,6 +148,8 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
 
 .wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:var(--v);color:var(--l);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:30}
 .wa svg{width:28px;height:28px}
+@media(min-width:861px){html{scroll-snap-type:y mandatory;scroll-padding-top:74px}section,footer{scroll-snap-align:start}#contato{scroll-snap-align:center}}
+@media(min-width:861px){.hero,.intro,.serv,#duvidas{background:transparent!important}body{transition:background-color .2s linear}}
 .fade{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
 .fade.on{opacity:1;transform:none}
 </style>
@@ -327,6 +329,15 @@ const setMenu=o=>{nv.classList.toggle('open',o);mb.setAttribute('aria-expanded',
 mb.addEventListener('click',()=>setMenu(!nv.classList.contains('open')));
 nv.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
+</script>
+<script>
+(function(){if(!matchMedia('(min-width:861px)').matches)return;
+const C={inicio:'#EAE2D8',intro:'#D3D4C2',servicos:'#F2F0EC',sobre:'#1F2A44',duvidas:'#F2F0EC',contato:'#F2F0EC'};
+const secs=[...document.querySelectorAll('main section')];
+secs.forEach(s=>{if(!s.id&&s.classList.contains('intro'))s.dataset.k='intro';else s.dataset.k=s.id});
+document.body.style.backgroundColor=C.inicio;
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const c=C[e.target.dataset.k];if(c)document.body.style.backgroundColor=c}}),{rootMargin:'-45% 0px -45% 0px'});
+secs.forEach(s=>ob.observe(s));})();
 </script>
 </body>
 </html>
