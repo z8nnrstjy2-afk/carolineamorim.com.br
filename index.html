@@ -34,8 +34,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(242,240,236,.92);backdro
 .logo svg{width:44px;height:44px}
 .logo .gd{font-size:21px;line-height:1;color:var(--m)}
 .logo .al{font-size:19px}
-.logo .mob,.logo .hcrp{display:none}
-@media(max-width:860px){.logo .mob{display:inline}.logo .hcrp{display:block;font-size:9.5px;letter-spacing:.22em;color:var(--m);margin-top:3px}}
+.logo .mob{display:none}
+.logo .hcrp{display:block;font-size:10px;letter-spacing:.22em;color:var(--m);margin-top:3px}
+@media(max-width:860px){.logo .mob{display:inline}.logo .hcrp{font-size:9.5px}}
 nav{display:flex;gap:28px;font-size:14px;letter-spacing:.05em}
 nav a:hover{color:var(--v)}
 .menu-btn{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;align-items:center;justify-content:center;color:var(--m)}
@@ -58,15 +59,15 @@ nav a:hover{color:var(--v)}
 .hero .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
 .hero .who{font-family:'Gilda Display',serif;font-size:22px;color:var(--m)}
 .hero .who span{font-family:'Allura',cursive;font-size:30px;color:var(--v);margin-left:4px;white-space:nowrap}
-.hero h1{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:clamp(34px,4.2vw,54px);line-height:1.1;margin:22px 0 22px;color:var(--v)}
+.hero h1{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:clamp(34px,4.2vw,54px);line-height:1.1;margin:12px 0 18px;color:var(--v)}
 @media(min-width:861px){.hero h1{white-space:nowrap}}
 .hero p{max-width:520px;font-size:17.5px}
 .hero .sub{margin-top:6px;font-size:15px;letter-spacing:.04em;color:var(--m)}
 .crp{display:inline-block;margin-top:8px;font-size:12px;letter-spacing:.25em;color:var(--v)}
-.hero .pts{list-style:none;display:grid;gap:10px;margin:4px 0 0;max-width:580px}
+.hero .pts{list-style:none;display:grid;gap:10px;margin:28px 0 0;max-width:580px}
 .hero .pts li{position:relative;padding-left:20px;font-size:17px;line-height:1.4}
 .hero .pts li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--v)}
-.hero .quote{margin-top:30px;font-family:'Playfair Display',serif;font-style:normal;font-size:clamp(19px,1.8vw,23px);line-height:1.4;color:var(--m);max-width:520px}
+.hero .quote{margin-top:0;font-family:'Playfair Display',serif;font-style:normal;font-size:clamp(19px,1.8vw,23px);line-height:1.4;color:var(--m);max-width:520px}
 .hero .ctas{margin-top:34px}
 .arch{aspect-ratio:4/5;border-radius:0;background:var(--s);width:100%;max-width:420px;justify-self:end}
 .arch img{height:130%;top:-16%;bottom:auto;object-position:center top}
@@ -77,8 +78,8 @@ nav a:hover{color:var(--v)}
   .arch img{height:100%;top:0;object-fit:cover;object-position:center 54%}
   .hero .who,.hero .crp{display:none}
   .hero h1{font-size:30px;margin:4px 0 12px;white-space:nowrap}
-  .hero .pts{gap:6px}.hero .pts li{font-size:15px}
-  .hero .quote{margin-top:16px;font-size:17px}
+  .hero .pts{gap:6px;margin-top:16px}.hero .pts li{font-size:15px}
+  .hero .quote{margin-top:0;font-size:17px}
   .hero .ctas{margin-top:18px}
 }
 
@@ -96,29 +97,30 @@ nav a:hover{color:var(--v)}
 @media(max-width:520px){.intro .txt>div p,.sobre .grid>div>p,details p{font-size:16px}}
 
 .serv{background:var(--w)}
-.serv .c{background:#fff}
 .intro{background:#D3D4C2}
 .serv .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
 .serv .ph{aspect-ratio:3/4;border-radius:0;background:var(--a)}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
-.c{background:var(--w);border:1px solid #e3dbd0;border-radius:12px;padding:20px}
-.c svg{width:24px;height:24px;color:var(--v)}
-.c .kick{font-size:10.5px;margin:10px 0 4px}
-.c p{font-size:15px;line-height:1.45}
 @media(max-width:860px){.serv .grid{grid-template-columns:1fr}.serv .ph{max-width:380px;width:100%}}
-@media(max-width:520px){.cards{grid-template-columns:1fr}}
+.serv .gb{grid-template-columns:1.2fr .8fr}
+.lista{list-style:none;margin-top:28px;display:grid;gap:18px}
+.lista li{display:flex;gap:16px;align-items:center}
+.lista .ic{width:48px;height:48px;border-radius:50%;background:var(--l);color:var(--v);display:flex;align-items:center;justify-content:center;flex:none}
+.lista .ic svg{width:22px;height:22px}
+.lista small{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--v);margin-bottom:2px}
+.lista li>span:last-child{font-size:17px;line-height:1.4}
+@media(max-width:860px){.serv .gb{grid-template-columns:1fr}.serv .gb .ph{order:-1}}
 
-.areas{background:var(--v);color:var(--l);border-radius:18px;padding:clamp(28px,5vw,56px);margin-top:clamp(56px,8vw,90px);position:relative;overflow:hidden}
-.areas h3{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.05}
-.areas h3 span{display:block;font-family:'Allura',cursive;font-size:clamp(30px,4vw,40px);color:var(--a)}
-.areas .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:34px;position:relative}
-.areas ol{list-style:none;counter-reset:n}
-.areas li{counter-increment:n;padding:11px 0;border-bottom:1px solid rgba(234,226,216,.2);display:flex;gap:14px}
-.areas li::before{content:counter(n,decimal-leading-zero);color:#E6BD9F;font-size:12px;padding-top:3px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid rgba(234,226,216,.4);border-radius:30px;padding:7px 14px;font-size:13.5px}
-.areas .lb{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#E6BD9F;margin-bottom:10px}
-@media(max-width:760px){.areas .cols{grid-template-columns:1fr;gap:30px}}
+.tb{margin-top:clamp(56px,8vw,90px);background:var(--l);border-radius:18px;padding:clamp(28px,5vw,56px);position:relative;overflow:hidden}
+.tb-leaf{position:absolute;right:-70px;top:-70px;width:300px;height:300px;opacity:.09;color:var(--v)}
+.tb h3{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.1;position:relative}
+.tb-in{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:30px;position:relative}
+.tb .lb{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--v);margin-bottom:14px}
+.tb .dem{list-style:none}
+.tb .dem li{font-family:'Playfair Display',serif;font-size:clamp(19px,2vw,22px);line-height:1.3;color:var(--v);padding:10px 0;border-bottom:1px solid rgba(123,45,53,.18)}
+.tb .dem li:last-child{border-bottom:0}
+.tb .tem{display:flex;flex-wrap:wrap;gap:9px}
+.tb .tem span{border:1px solid rgba(123,45,53,.35);border-radius:30px;padding:7px 15px;font-size:14.5px;line-height:1.3;background:rgba(255,255,255,.45)}
+@media(max-width:760px){.tb-in{grid-template-columns:1fr;gap:30px}}
 
 .sobre{background:var(--m);color:var(--l)}
 .sobre h2 i{color:var(--a)}
@@ -199,14 +201,13 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
   <div class="wrap grid">
     <div class="fade">
       <div class="who">Caroline Amorim <span>– Psicóloga Clínica</span></div>
-      <div class="crp">CRP 08/48205</div>
       <h1>Psicoterapia para adultos</h1>
+      <blockquote class="quote">"O sofrimento humano só é intolerável quando ninguém cuida."</blockquote>
       <ul class="pts">
         <li>Foco em Autismo (TEA), TDAH e Altas Habilidades/Superdotação (AH/SD)</li>
         <li>On-line e presencial em Curitiba/PR</li>
         <li>Um processo construído com você e para você</li>
       </ul>
-      <blockquote class="quote">"O sofrimento humano só é intolerável quando ninguém cuida."</blockquote>
       <div class="ctas"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vi%20o%20seu%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
     </div>
     <div class="ph arch fade"><img src="assets/images/pictures/foto1.jpg" alt="Caroline Amorim, psicóloga em Curitiba"></div>
@@ -230,38 +231,36 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
 <!-- SERVIÇOS -->
 <section class="serv" id="servicos">
   <div class="wrap">
-    <div class="grid">
-      <div class="ph fade"><img src="assets/images/pictures/foto2.jpg" alt="Caroline Amorim, psicóloga clínica em Curitiba, atendimento presencial e on-line" loading="lazy"></div>
+    <div class="grid gb">
       <div class="fade">
         <div class="kick">Serviços</div>
         <h2 style="margin-top:10px">Como posso te <i>acompanhar</i></h2>
-        <div class="cards">
-          <div class="c"><svg><use href="#i-user"/></svg><div class="kick">Atendimento</div><p>Psicoterapia individual</p></div>
-          <div class="c"><svg><use href="#i-users"/></svg><div class="kick">Público</div><p>Pessoas acima de 18 anos</p></div>
-          <div class="c"><svg><use href="#i-globe"/></svg><div class="kick">Destinado a</div><p>Pessoas que falam português e residem no Brasil ou no exterior</p></div>
-          <div class="c"><svg><use href="#i-place"/></svg><div class="kick">Modalidade</div><p>On-line e Presencial em Curitiba/PR</p></div>
-        </div>
+        <ul class="lista">
+          <li><span class="ic"><svg><use href="#i-user"/></svg></span><span><small>Atendimento</small>Psicoterapia individual</span></li>
+          <li><span class="ic"><svg><use href="#i-users"/></svg></span><span><small>Público</small>Pessoas acima de 18 anos</span></li>
+          <li><span class="ic"><svg><use href="#i-globe"/></svg></span><span><small>Destinado a</small>Pessoas que falam português e residem no Brasil ou no exterior</span></li>
+          <li><span class="ic"><svg><use href="#i-place"/></svg></span><span><small>Modalidade</small>On-line e Presencial em Curitiba/PR</span></li>
+        </ul>
         <div class="mid-cta"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vi%20o%20seu%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
       </div>
+      <div class="ph fade"><img src="assets/images/pictures/foto2.jpg" alt="Caroline Amorim, psicóloga clínica em Curitiba, atendimento presencial e on-line" loading="lazy"></div>
     </div>
 
-    <div class="areas fade">
-      <svg style="position:absolute;right:-80px;bottom:-80px;width:340px;height:340px;opacity:.08;color:var(--l)"><use href="#l3"/></svg>
-      <h3>Áreas &amp; temas <span>de atendimento</span></h3>
-      <div class="cols">
+    <div class="tb fade">
+      <svg class="tb-leaf"><use href="#l3"/></svg>
+      <h3>Áreas e temas</h3>
+      <div class="tb-in">
         <div><div class="lb">Demandas</div>
-          <ol>
+          <ul class="dem">
             <li>Ansiedade</li>
             <li>Depressão</li>
             <li>TEA – Transtorno do Espectro Autista</li>
             <li>Transtorno de Déficit de Atenção e Hiperatividade – TDAH</li>
             <li>Altas Habilidades/Superdotação – AH/SD</li>
-          </ol>
+          </ul>
         </div>
         <div><div class="lb">Temas</div>
-          <div class="chips">
-            <span class="chip">Relacionamentos pessoais</span><span class="chip">Relacionamentos familiares</span><span class="chip">Relacionamentos profissionais</span><span class="chip">Habilidades sociais</span><span class="chip">Regulação emocional</span><span class="chip">Gestão de tempo e organização</span><span class="chip">Hábitos e rotina</span><span class="chip">Autocuidado e autoestima</span><span class="chip">Perfeccionismo</span><span class="chip">Procrastinação</span><span class="chip">Saúde mental</span><span class="chip">Entre outros</span>
-          </div>
+          <p class="tem"><span>Relacionamentos pessoais</span><span>Relacionamentos familiares</span><span>Relacionamentos profissionais</span><span>Habilidades sociais</span><span>Regulação emocional</span><span>Gestão de tempo e organização</span><span>Hábitos e rotina</span><span>Autocuidado e autoestima</span><span>Perfeccionismo</span><span>Procrastinação</span><span>Saúde mental</span><span>Entre outros</span></p>
         </div>
       </div>
     </div>
