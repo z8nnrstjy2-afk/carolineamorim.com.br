@@ -292,3 +292,8 @@ main>.fim{min-height:0;padding:0}
 /* página 2: a foto fica mais em pé, para o rosto e o livro aparecerem */
 @media(min-width:1540px){.intro .wrap{grid-template-columns:1fr 392px}.intro .ph{min-height:500px}.intro .txt{align-self:center}.intro .txt .lead{font-size:31px}.intro .txt>div p{font-size:19px}}
 @media(max-width:860px){.intro .ph{aspect-ratio:4/5}}
+/* v60: página 2 com a foto à esquerda e o texto à direita, no computador */
+@media(min-width:861px){.intro .ph{order:-1}.intro .wrap{grid-template-columns:.8fr 1.2fr}}
+@media(min-width:1120px){.intro .wrap{grid-template-columns:1fr 671px}}
+@media(min-width:1540px){.intro .wrap{grid-template-columns:392px 1fr}}
+.t1{left:auto;right:4px;transform:rotate(24deg)}
