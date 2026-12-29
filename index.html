@@ -9,164 +9,7 @@
 <link rel="icon" href="assets/images/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Allura&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Didact+Gothic&display=swap" rel="stylesheet">
-<style>
-:root{--v:#7B2D35;--m:#1F2A44;--a:#D9A382;--o:#737552;--s:#A3A585;--l:#EAE2D8;--w:#F2F0EC;--t:#726866}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Didact Gothic',sans-serif;color:var(--m);background:var(--w);line-height:1.65;font-size:16.5px}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-.al{font-family:'Allura',cursive;line-height:1}
-.gd{font-family:'Gilda Display',serif}
-.kick{font-size:12px;letter-spacing:.38em;text-transform:uppercase;color:var(--v)}
-h2{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(32px,5vw,46px);line-height:1.1}
-h2 i{color:var(--v)}
-section{padding:clamp(64px,9vw,110px) 0}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:40px;font-size:15px;letter-spacing:.03em;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.15)}
-.btn svg{width:18px;height:18px}
-.ph{position:relative;overflow:hidden}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
-
-header{position:sticky;top:0;z-index:20;background:rgba(242,240,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e3dbd0}
-.hd{display:flex;align-items:center;justify-content:space-between;height:74px}
-.logo{display:flex;align-items:center;gap:8px;color:var(--v)}
-.logo svg{width:44px;height:44px}
-.logo .gd{font-size:21px;line-height:1;color:var(--m)}
-.logo .al{font-size:19px}
-.logo .mob{display:none}
-.logo .hcrp{display:block;font-size:10px;letter-spacing:.22em;color:var(--m);margin-top:3px}
-@media(max-width:860px){.logo .mob{display:inline}.logo .hcrp{font-size:9.5px}}
-nav{display:flex;gap:28px;font-size:14px;letter-spacing:.05em}
-nav a:hover{color:var(--v)}
-.menu-btn{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;align-items:center;justify-content:center;color:var(--m)}
-.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:24px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .25s,background .25s}
-.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
-.menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
-.menu-btn[aria-expanded="true"] span{background:transparent}
-.menu-btn[aria-expanded="true"] span::before{transform:translateY(7px) rotate(45deg)}
-.menu-btn[aria-expanded="true"] span::after{transform:translateY(-7px) rotate(-45deg)}
-@media(max-width:860px){
-  .menu-btn{display:flex}
-  nav{display:none;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:var(--w);border-bottom:1px solid #e3dbd0;box-shadow:0 12px 24px rgba(0,0,0,.08);padding:8px 22px 16px;font-size:16px}
-  nav.open{display:flex}
-  nav a{padding:14px 0;border-bottom:1px solid #ece5db}
-  nav a:last-child{border-bottom:0}
-}
-
-/* início */
-.hero{background:var(--l);position:relative;overflow:hidden;padding:clamp(40px,5vw,64px) 0}
-.hero .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
-.hero .who{font-family:'Gilda Display',serif;font-size:22px;color:var(--m)}
-.hero .who span{font-family:'Allura',cursive;font-size:30px;color:var(--v);margin-left:4px;white-space:nowrap}
-.hero h1{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:clamp(34px,4.2vw,54px);line-height:1.1;margin:12px 0 18px;color:var(--v)}
-@media(min-width:861px){.hero h1{white-space:nowrap}}
-.hero p{max-width:520px;font-size:17.5px}
-.hero .sub{margin-top:6px;font-size:15px;letter-spacing:.04em;color:var(--m)}
-.crp{display:inline-block;margin-top:8px;font-size:12px;letter-spacing:.25em;color:var(--v)}
-.hero .pts{list-style:none;display:grid;gap:10px;margin:28px 0 0;max-width:580px}
-.hero .pts li{position:relative;padding-left:20px;font-size:17px;line-height:1.4}
-.hero .pts li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--v)}
-.hero .quote{margin-top:0;font-family:'Playfair Display',serif;font-style:normal;font-size:clamp(19px,1.8vw,23px);line-height:1.4;color:var(--m);max-width:520px}
-.hero .ctas{margin-top:34px}
-.arch{aspect-ratio:4/5;border-radius:0;background:var(--s);width:100%;max-width:420px;justify-self:end}
-.arch img{height:130%;top:-16%;bottom:auto;object-position:center top}
-@media(max-width:860px){
-  .hero{padding:20px 0 28px}
-  .hero .grid{grid-template-columns:1fr;gap:18px}
-  .arch{order:-1;width:min(100%,270px);max-width:none;margin:0 auto;aspect-ratio:1/1;justify-self:center}
-  .arch img{height:100%;top:0;object-fit:cover;object-position:center 54%}
-  .hero .who,.hero .crp{display:none}
-  .hero h1{font-size:30px;margin:4px 0 12px;white-space:nowrap}
-  .hero .pts{gap:6px;margin-top:16px}.hero .pts li{font-size:15px}
-  .hero .quote{margin-top:0;font-size:17px}
-  .hero .ctas{margin-top:18px}
-}
-
-
-.intro .txt{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
-.intro .txt .lead{margin:0;font-size:clamp(22px,2.6vw,28px)}
-@media(min-width:1000px){.intro .txt .lead{font-size:25px;text-align:justify;hyphens:none;-webkit-hyphens:none}}
-@media(max-width:860px){.intro .txt{grid-template-columns:1fr;gap:22px}}
-.intro .txt>svg{left:-95px!important;top:-70px!important}
-.intro p{font-size:17.5px}
-.intro .lead{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(22px,2.6vw,28px);line-height:1.35;color:var(--v);margin-bottom:26px}
-.intro p+p{margin-top:18px}
-.intro b{color:var(--v);font-weight:700}
-.intro .txt>div p,.sobre .grid>div>p,details p{text-align:justify;text-justify:inter-word;hyphens:none;-webkit-hyphens:none}
-@media(max-width:520px){.intro .txt>div p,.sobre .grid>div>p,details p{font-size:16px}}
-
-.serv{background:var(--w)}
-.intro{background:#D3D4C2}
-.serv .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
-.serv .ph{aspect-ratio:3/4;border-radius:0;background:var(--a)}
-@media(max-width:860px){.serv .grid{grid-template-columns:1fr}.serv .ph{max-width:380px;width:100%}}
-.serv .gb{grid-template-columns:1.2fr .8fr}
-.lista{list-style:none;margin-top:28px;display:grid;gap:18px}
-.lista li{display:flex;gap:16px;align-items:center}
-.lista .ic{width:48px;height:48px;border-radius:50%;background:var(--l);color:var(--v);display:flex;align-items:center;justify-content:center;flex:none}
-.lista .ic svg{width:22px;height:22px}
-.lista small{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--v);margin-bottom:2px}
-.lista li>span:last-child{font-size:17px;line-height:1.4}
-@media(max-width:860px){.serv .gb{grid-template-columns:1fr}.serv .gb .ph{order:-1}}
-
-.tb{margin-top:clamp(56px,8vw,90px);background:var(--l);border-radius:18px;padding:clamp(28px,5vw,56px);position:relative;overflow:hidden}
-.tb-leaf{position:absolute;right:-70px;top:-70px;width:300px;height:300px;opacity:.09;color:var(--v)}
-.tb h3{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.1;position:relative}
-.tb-in{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:30px;position:relative}
-.tb .lb{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--v);margin-bottom:14px}
-.tb .dem{list-style:none}
-.tb .dem li{font-family:'Playfair Display',serif;font-size:clamp(19px,2vw,22px);line-height:1.3;color:var(--v);padding:10px 0;border-bottom:1px solid rgba(123,45,53,.18)}
-.tb .dem li:last-child{border-bottom:0}
-.tb .tem{display:flex;flex-wrap:wrap;gap:9px}
-.tb .tem span{border:1px solid rgba(123,45,53,.35);border-radius:30px;padding:7px 15px;font-size:14.5px;line-height:1.3;background:rgba(255,255,255,.45)}
-@media(max-width:760px){.tb-in{grid-template-columns:1fr;gap:30px}}
-
-.sobre{background:var(--m);color:var(--l)}
-.sobre h2 i{color:var(--a)}
-.sobre .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
-.sobre .ph{aspect-ratio:4/5;border-radius:0;background:var(--o)}
-.sobre .ph img{object-position:center top}
-.sobre p+p{margin-top:16px}
-.sobre b{color:var(--a);font-weight:700}
-.sobre .crp{margin:0 0 20px;color:var(--a)}
-.sobre .btn{background:var(--a)!important;color:var(--m)!important}
-.mid-cta{margin-top:28px}
-@media(max-width:860px){.sobre .grid{grid-template-columns:1fr}.sobre .ph{order:-1;max-width:380px;width:100%}}
-
-details{border-bottom:1px solid #d8cfc4;padding:20px 0}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-family:'Playfair Display',serif;font-size:21px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--v);font-size:26px;line-height:1;transition:transform .25s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{margin-top:12px;max-width:780px;color:#3d4254}
-details b{color:var(--v)}
-
-.cta{background:var(--a);color:var(--m);border-radius:18px;padding:clamp(44px,7vw,80px) 24px;text-align:center;position:relative;overflow:hidden}
-.cta h2 i{color:var(--v)}
-.cta .petal{position:absolute;width:200px;height:200px;opacity:.22;color:var(--v)}
-
-footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64px,9vw,110px)}
-.ft{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px}
-.ft .gd{font-size:26px;line-height:1}
-.ft .al{font-size:26px}
-.ft p,.ft li{font-size:14.5px}
-.ft ul{list-style:none;display:grid;gap:9px}
-.ft li{display:flex;gap:10px;align-items:flex-start}
-.ft li svg{width:16px;height:16px;flex:none;margin-top:3px}
-.ft a{text-decoration:underline;text-decoration-color:rgba(234,226,216,.4);text-underline-offset:3px}
-.ft a:hover{text-decoration-color:currentColor}
-.ft .lb{font-size:11px;letter-spacing:.3em;text-transform:uppercase;opacity:.9;margin-bottom:12px}
-.copy{border-top:1px solid rgba(234,226,216,.25);margin-top:40px;padding-top:20px;font-size:12.5px;opacity:.9;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-@media(max-width:760px){.ft{grid-template-columns:1fr}}
-
-.wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:var(--v);color:var(--l);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:30}
-.wa svg{width:28px;height:28px}
-@media(min-width:861px){html{scroll-snap-type:y mandatory;scroll-padding-top:74px}section,footer{scroll-snap-align:start}#contato{scroll-snap-align:center}}
-@media(min-width:861px){.hero,.intro,.serv,#duvidas{background:transparent!important}body{transition:background-color .2s linear}}
-.fade{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
-.fade.on{opacity:1;transform:none}
-</style>
+<link rel="stylesheet" href="assets/css/site.css?v=58">
 </head>
 <body>
 
@@ -187,7 +30,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
 
 <header>
   <div class="wrap hd">
-    <a href="#inicio" class="logo" aria-label="Caroline Amorim, Psicóloga: voltar ao início"><svg aria-hidden="true"><use href="#l3"/></svg><div><div class="gd">Caroline Amorim</div><div class="al">Psicóloga<span class="mob"> Clínica</span></div><div class="hcrp">CRP 08/48205</div></div></a>
+    <a href="#inicio" class="logo" aria-label="Caroline Amorim, Psicóloga: voltar ao início"><svg aria-hidden="true"><use href="#l3"/></svg><div><div class="gd">Caroline Amorim</div><div class="al">Psicóloga</div><div class="hcrp">CRP 08/48205</div></div></a>
     <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
     <nav id="menu" aria-label="Menu principal"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre mim</a><a href="#duvidas">Dúvidas frequentes</a><a href="#contato">Contato</a></nav>
   </div>
@@ -200,11 +43,10 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
   <svg style="position:absolute;left:-120px;top:-100px;width:420px;height:420px;opacity:.07;color:var(--v)"><use href="#l3"/></svg>
   <div class="wrap grid">
     <div class="fade">
-      <div class="who">Caroline Amorim <span>– Psicóloga Clínica</span></div>
       <h1>Psicoterapia para adultos</h1>
       <blockquote class="quote">"O sofrimento humano só é intolerável quando ninguém cuida."</blockquote>
       <ul class="pts">
-        <li>Foco em Autismo (TEA), TDAH e Altas Habilidades/Superdotação (AH/SD)</li>
+        <li>Atendimento especializado em Autismo (TEA), TDAH e Altas Habilidades/<wbr>Superdotação (AH/SD)</li>
         <li>On-line e presencial em Curitiba/PR</li>
         <li>Um processo construído com você e para você</li>
       </ul>
@@ -220,10 +62,10 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
       <svg style="position:absolute;left:-60px;top:-40px;width:120px;height:120px;opacity:.18;color:var(--v);transform:rotate(-25deg)"><use href="#petal"/></svg>
       <p class="lead">Um espaço seguro para explorar sua história, (re)encontrar-se e desenvolver ferramentas práticas para viver com mais presença.</p>
       <div>
-      <p>É possível <b>aprender a viver melhor</b>, de uma forma mais leve e sem tanto custo emocional. Meu papel é construir com você um caminho que conduza a uma vida com <b>mais autonomia</b>, equilibrada e tranquila, na qual seja possível ampliar a flexibilidade diante das dificuldades, usufruir do bem-estar que a vida pode proporcionar e, ao mesmo tempo, <b>afastar-se do sofrimento</b>.</p>
+      <p>É possível <b>aprender a viver melhor</b>, de uma forma mais leve e sem tanto custo emocional. Meu papel é construir com você um caminho que conduza a uma vida equilibrada e tranquila, com <b>mais autonomia</b>, na qual seja possível ampliar a flexibilidade diante das dificuldades, usufruir do bem-estar que a vida pode proporcionar e, ao mesmo tempo, <b>afastar-se do sofrimento</b>.</p>
       <p>Para isso, quero conhecer você para além da dificuldade que trouxe você à terapia: <b>sua história, suas relações e aquilo que tem importância na sua vida</b>. É a partir dessa compreensão que trabalharemos para construir uma vida mais significativa.</p>
-      <div class="mid-cta"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vi%20o%20seu%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
       </div>
+      <div class="mid-cta"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vi%20o%20seu%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
     </div>
   </div>
 </section>
@@ -248,7 +90,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
 
     <div class="tb fade">
       <svg class="tb-leaf"><use href="#l3"/></svg>
-      <h3>Áreas e temas</h3>
+      <h3>Áreas e temas <i>de atendimento</i></h3>
       <div class="tb-in">
         <div><div class="lb">Demandas</div>
           <ul class="dem">
@@ -260,7 +102,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
           </ul>
         </div>
         <div><div class="lb">Temas</div>
-          <p class="tem"><span>Relacionamentos pessoais</span><span>Relacionamentos familiares</span><span>Relacionamentos profissionais</span><span>Habilidades sociais</span><span>Regulação emocional</span><span>Gestão de tempo e organização</span><span>Hábitos e rotina</span><span>Autocuidado e autoestima</span><span>Perfeccionismo</span><span>Procrastinação</span><span>Saúde mental</span><span>Entre outros</span></p>
+          <p class="tem"><span>Relacionamentos pessoais</span><span>Relacionamentos familiares</span><span>Relacionamentos profissionais</span><span>Habilidades sociais</span><span>Regulação emocional</span><span>Gestão de tempo e organização</span><span>Hábitos e rotina</span><span>Autocuidado e autoestima</span><span>Perfeccionismo</span><span>Procrastinação</span><span>Saúde mental</span><span>Bem-estar</span><span>Flexibilidade psicológica</span><span>Entre outros</span></p>
         </div>
       </div>
     </div>
@@ -273,15 +115,38 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
     <div class="fade">
       <h2 style="margin-bottom:10px">Sobre <i>mim</i></h2>
       <div class="crp">Caroline Amorim · CRP 08/48205</div>
-      <p>Sou psicóloga, com atuação clínica e foco em atendimento de adultos, especialmente em casos relacionados a <b>Autismo (TEA), TDAH, Altas Habilidades/Superdotação (AH/SD), dupla excepcionalidade, transtornos de ansiedade e transtornos depressivos</b>.</p>
-      <p>Busco me manter atualizada com as pesquisas e inovações da área. Meu compromisso é oferecer um atendimento ético, acolhedor, fundamentado em evidências científicas e sem julgamentos. Como cada pessoa é única, o atendimento é cuidadosamente adaptado às suas necessidades, ao seu ritmo e ao seu contexto.</p>
-      <p>Atualmente, <b>trabalho com psicoterapia, especialmente com pessoas neurodivergentes</b>, tanto presencial (em Curitiba/PR) quanto on-line.</p>
-      <p>Antes da Psicologia, me formei em Administração e atuei por 15 anos em áreas administrativas e de Recursos Humanos. Essa experiência me proporcionou uma compreensão mais refinada das dinâmicas de trabalho e das organizações, o que contribui para o cuidado de demandas ligadas à carreira e às relações profissionais.</p>
-      <div class="mid-cta"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vi%20o%20seu%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
+      <p>Sou psicóloga clínica, com atuação voltada para adultos e foco em <b>neurodivergências, como Autismo (TEA), TDAH, Altas Habilidades/<wbr>Superdotação (AH/SD) e dupla excepcionalidade</b>. Também atendo pessoas com <b>transtornos de ansiedade e transtornos depressivos</b>.</p>
+      <p>Sou pós-graduanda em <b>Psicoterapia para Adultos Neurodivergentes</b> e em <b>Terapias Cognitivo-Comportamentais</b>, além de Formação e Capacitação em <b>Psicopatologia</b>.</p>
+      <p>Minha base teórica está concentrada nas <b>Terapias Comportamentais e Contextuais</b>, baseadas em evidências e com alta comprovação de eficácia.</p>
+      <p>Antes da Psicologia, me formei em Administração e atuei por 15 anos na área, o que contribui para o cuidado de <b>demandas ligadas à carreira e às relações profissionais</b>.</p>
+      <div class="mid-cta acoes"><a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vi%20o%20seu%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos." target="_blank" rel="noopener" style="background:var(--v);color:var(--l)"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a><button class="btn lin abrir" type="button" aria-expanded="false" aria-controls="historia">Um pouco da minha história <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
     </div>
     <div class="ph fade"><img src="assets/images/pictures/foto3.jpg" alt="Retrato de Caroline Amorim, psicóloga em Curitiba" loading="lazy"></div>
   </div>
 </section>
+
+<!-- UM POUCO DA MINHA HISTÓRIA (abre pelo botão do Sobre mim) -->
+<section class="cam" id="historia" tabindex="-1" aria-labelledby="historia-t">
+  <div class="wrap grid">
+    <div class="ph fade"><img loading="lazy" src="assets/images/pictures/foto5.jpg" alt="Caroline Amorim, psicóloga em Curitiba, caminhando e sorrindo"></div>
+    <div class="fade">
+    <h2 id="historia-t">Um pouco da minha <i>história</i></h2>
+    <div class="hist">
+      <p>Em 2020, um familiar próximo recebeu o diagnóstico de autismo. Desde então, convivo de perto com essa realidade e vejo a diferença que faz um <b>acompanhamento especializado, pensado para as necessidades de cada indivíduo</b>. É esse mesmo cuidado que ofereço a quem atendo.</p>
+      <p>Para mim, atender adultos neurodivergentes é <b>uma escolha feita com muito afeto, cuidado e propósito</b>. Confio na ciência e no potencial de transformação da psicoterapia, com a experiência de quem também foi transformada pelo <b>poder da escuta</b> em processos psicoterapêuticos. Acredito, acima de tudo, nas pessoas, e é essa confiança que me move em cada atendimento.</p>
+    </div>
+    <ul class="cv">
+      <li>Psicóloga clínica – CRP 08/48205</li>
+      <li>Pós-graduanda em Psicoterapia para Adultos Neurodivergentes: TEA, TDAH e AH/SD</li>
+      <li>Pós-graduanda em Terapias Cognitivo-Comportamentais</li>
+      <li>Formação e Capacitação em Psicopatologia</li>
+      <li>Graduada em Administração e especialista em Recursos Humanos, com experiência nos setores público e privado, de pequenas empresas a bancos e multinacionais, e também como empreendedora</li>
+    </ul>
+    <button class="btn fechar" type="button">Mostrar menos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  </div>
+</section>
+<script>document.getElementById("historia").hidden=true</script>
 
 <!-- DÚVIDAS -->
 <section id="duvidas">
@@ -300,6 +165,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
       <svg class="petal" style="left:-40px;top:-40px;transform:rotate(-30deg)"><use href="#petal"/></svg>
       <svg class="petal" style="right:-50px;bottom:-60px;transform:rotate(150deg)"><use href="#petal"/></svg>
       <h2>O primeiro passo pode ser <i>agora</i></h2>
+      <p class="cta-f">Não espere chegar ao limite para se cuidar, <br class="qb">estou aqui para trilhar esse caminho com você.</p>
       <a class="btn" href="https://wa.me/5541998654031?text=Ol%C3%A1%2C%20Caroline!%20Vi%20o%20seu%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos." target="_blank" rel="noopener" style="background:var(--v);color:var(--l);margin-top:28px"><svg><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a>
     </div>
   </div>
@@ -312,9 +178,8 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
   <div class="wrap">
     <div class="ft">
       <div>
-        <div style="display:flex;align-items:center;gap:8px"><svg style="width:52px;height:52px;color:var(--l)"><use href="#l3"/></svg><div><div class="gd">Caroline Amorim</div><div class="al">Psicóloga</div></div></div>
-        <p style="margin-top:16px;max-width:320px">Um espaço de escuta, cuidado e acolhimento para adultos, presencial e on-line.</p>
-        <p style="margin-top:10px;font-size:12.5px;letter-spacing:.25em">CRP 08/48205</p>
+        <div style="display:flex;align-items:center;gap:8px"><svg style="width:52px;height:52px;color:var(--l)"><use href="#l3"/></svg><div><div class="gd">Caroline Amorim</div><div class="al">Psicóloga</div><div class="hcrp">CRP 08/48205</div></div></div>
+        <p style="margin-top:16px;max-width:320px">Um espaço de escuta, cuidado e acolhimento, presencial e on-line.</p>
       </div>
       <div><div class="lb">Contato</div>
         <ul>
@@ -327,7 +192,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
         <ul><li><svg><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Caroline%20Amorim%20Psic%C3%B3loga&amp;query_place_id=ChIJD253RSHl3JQRF4G7WQk4tP4" target="_blank" rel="noopener">Avenida Cândido de Abreu, 70<br>Centro Cívico · Curitiba/PR</a></li></ul>
       </div>
     </div>
-    <div class="copy"><span>© Caroline Amorim · Psicóloga Clínica</span><span>Curitiba/PR</span></div>
+    <div class="copy"><span>Caroline Amorim · Psicóloga</span><span>Curitiba/PR</span></div>
   </div>
 </footer>
 
@@ -341,15 +206,10 @@ const setMenu=o=>{nv.classList.toggle('open',o);mb.setAttribute('aria-expanded',
 mb.addEventListener('click',()=>setMenu(!nv.classList.contains('open')));
 nv.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
-</script>
-<script>
-(function(){if(!matchMedia('(min-width:861px)').matches)return;
-const C={inicio:'#EAE2D8',intro:'#D3D4C2',servicos:'#F2F0EC',sobre:'#1F2A44',duvidas:'#F2F0EC',contato:'#F2F0EC'};
-const secs=[...document.querySelectorAll('main section')];
-secs.forEach(s=>{if(!s.id&&s.classList.contains('intro'))s.dataset.k='intro';else s.dataset.k=s.id});
-document.body.style.backgroundColor=C.inicio;
-const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const c=C[e.target.dataset.k];if(c)document.body.style.backgroundColor=c}}),{rootMargin:'-45% 0px -45% 0px'});
-secs.forEach(s=>ob.observe(s));})();
+const hs=document.getElementById('historia'),ab=document.querySelector('.abrir');
+const setHist=o=>{hs.hidden=!o;ab.setAttribute('aria-expanded',o);if(o){hs.scrollIntoView();hs.focus({preventScroll:true});}else{document.getElementById('sobre').scrollIntoView({behavior:'instant'});ab.focus({preventScroll:true});}};
+ab.addEventListener('click',()=>setHist(hs.hidden));
+hs.querySelector('.fechar').addEventListener('click',()=>setHist(false));
 </script>
 </body>
 </html>
