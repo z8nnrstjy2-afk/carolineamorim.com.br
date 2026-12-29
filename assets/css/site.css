@@ -297,3 +297,10 @@ main>.fim{min-height:0;padding:0}
 @media(min-width:1120px){.intro .wrap{grid-template-columns:1fr 671px}}
 @media(min-width:1540px){.intro .wrap{grid-template-columns:392px 1fr}}
 .t1{left:auto;right:4px;transform:rotate(24deg)}
+/* v61: celular. O Safari do iPhone mostra a página por trás da barra de baixo: a 1ª página vai até o fim da tela,
+   e o conteúdo continua centralizado na parte livre (acima da barra) */
+@media(max-width:860px){
+  main>.hero{min-height:calc(100lvh - 75px);align-items:flex-start}
+  .hero>.wrap{min-height:calc(100svh - 111px);align-content:center}
+  @supports(-webkit-touch-callout:none){main>.hero{min-height:calc(max(100lvh,100svh + 104px) - 75px)}}
+}
