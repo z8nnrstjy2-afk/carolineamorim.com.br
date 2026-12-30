@@ -1,7 +1,7 @@
 :root{--v:#7B2D35;--m:#1F2A44;--a:#D9A382;--o:#737552;--s:#A3A585;--l:#EAE2D8;--w:#F2F0EC;--t:#726866}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Didact Gothic',sans-serif;color:var(--m);background:var(--w);line-height:1.65;font-size:16.5px}
+body{font-family:'Lato',sans-serif;color:var(--m);background:var(--w);line-height:1.65;font-size:16.5px}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 .al{font-family:'Allura',cursive;line-height:1}
@@ -32,7 +32,7 @@ nav a:hover{color:var(--v)}
 .menu-btn[aria-expanded="true"] span{background:transparent}
 .menu-btn[aria-expanded="true"] span::before{transform:translateY(7px) rotate(45deg)}
 .menu-btn[aria-expanded="true"] span::after{transform:translateY(-7px) rotate(-45deg)}
-@media(max-width:860px){
+@media(max-width:740px){
   .menu-btn{display:flex}
   nav{display:none;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:var(--w);border-bottom:1px solid #e3dbd0;box-shadow:0 12px 24px rgba(0,0,0,.08);padding:8px 22px 16px;font-size:16px}
   nav.open{display:flex}
@@ -44,7 +44,7 @@ nav a:hover{color:var(--v)}
 .hero{background:var(--l);position:relative;overflow:hidden;padding:clamp(40px,5vw,64px) 0}
 .hero .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
 .hero h1{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:clamp(34px,4.2vw,54px);line-height:1.1;margin:0 0 18px;color:var(--v)}
-@media(min-width:861px){.hero h1{white-space:nowrap}}
+@media(min-width:741px){.hero h1{white-space:nowrap}}
 .hero p{max-width:520px;font-size:17.5px}
 .hero .sub{margin-top:6px;font-size:15px;letter-spacing:.04em;color:var(--m)}
 .crp{display:inline-block;margin-top:8px;font-size:12px;letter-spacing:.25em;color:var(--v)}
@@ -55,7 +55,7 @@ nav a:hover{color:var(--v)}
 .hero .ctas{margin-top:34px}
 .arch{aspect-ratio:4/5;border-radius:0;background:var(--s);width:100%;max-width:420px;justify-self:end}
 .arch img{height:130%;top:-16%;bottom:auto;object-position:center top}
-@media(max-width:860px){
+@media(max-width:740px){
   .hero{padding:20px 0 28px}
   .hero .grid{grid-template-columns:1fr;gap:18px}
   .arch{order:-1;width:min(100%,270px);max-width:none;margin:0 auto;aspect-ratio:1/1;justify-self:center}
@@ -70,19 +70,19 @@ nav a:hover{color:var(--v)}
 .intro .txt{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
 .intro .txt .lead{margin:0;font-size:clamp(22px,2.6vw,28px)}
 @media(min-width:1000px){.intro .txt .lead{font-size:25px;text-align:justify;hyphens:none;-webkit-hyphens:none}}
-@media(max-width:860px){.intro .txt{grid-template-columns:1fr;gap:22px}}
+@media(max-width:740px){.intro .txt{grid-template-columns:1fr;gap:22px}}
 .intro .txt>svg{left:-95px!important;top:-70px!important}
 .intro p{font-size:17.5px}
 .intro .lead{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(22px,2.6vw,28px);line-height:1.35;color:var(--v);margin-bottom:26px}
 .intro p+p{margin-top:18px}
 .intro b{color:var(--v);font-weight:700}
-.intro .txt>div p,.sobre .grid>div>p,details p{text-align:justify;text-justify:inter-word;font-kerning:none;hyphens:none;-webkit-hyphens:none}
+.intro .txt>div p,.sobre .grid>div>p,details p{text-align:justify;text-justify:inter-word;font-kerning:normal;hyphens:none;-webkit-hyphens:none}
 @media(max-width:520px){.intro .txt>div p,.sobre .grid>div>p,details p{font-size:16px}}
 
 .serv{background:var(--w)}
 .serv .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
 .serv .ph{aspect-ratio:3/4;border-radius:0;background:var(--a)}
-@media(max-width:860px){.serv .grid{grid-template-columns:1fr}.serv .ph{max-width:380px;width:100%}}
+@media(max-width:740px){.serv .grid{grid-template-columns:1fr}.serv .ph{max-width:380px;width:100%}}
 .serv .gb{grid-template-columns:1.2fr .8fr}
 .lista{list-style:none;margin-top:28px;display:grid;gap:18px}
 .lista li{display:flex;gap:16px;align-items:center}
@@ -90,7 +90,7 @@ nav a:hover{color:var(--v)}
 .lista .ic svg{width:22px;height:22px}
 .lista small{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--v);margin-bottom:2px}
 .lista li>span:last-child{font-size:17px;line-height:1.4}
-@media(max-width:860px){.serv .gb{grid-template-columns:1fr}.serv .gb .ph{order:-1}}
+@media(max-width:740px){.serv .gb{grid-template-columns:1fr}.serv .gb .ph{order:-1}}
 
 .tb{margin-top:clamp(56px,8vw,90px);background:var(--v);color:var(--l);border-radius:18px;padding:clamp(28px,5vw,56px);position:relative;overflow:hidden}
 .tb-leaf{position:absolute;right:-70px;top:-70px;width:300px;height:300px;opacity:.1;color:var(--l)}
@@ -117,7 +117,7 @@ nav a:hover{color:var(--v)}
 .mid-cta{margin-top:28px}
 @media(min-width:1120px){.sobre .grid{grid-template-columns:671px 1fr;gap:48px}.sobre .grid>div>p{font-size:16px}}
 @media(max-width:520px){.sobre .grid>div>p{font-size:15.5px}}
-@media(max-width:860px){.sobre .grid{grid-template-columns:1fr}.sobre .ph{order:-1;max-width:380px;width:100%}}
+@media(max-width:740px){.sobre .grid{grid-template-columns:1fr}.sobre .ph{order:-1;max-width:380px;width:100%}}
 
 details{border-bottom:1px solid #d8cfc4;padding:20px 0}
 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-family:'Playfair Display',serif;font-size:21px}
@@ -149,7 +149,7 @@ footer{background:#5A5C40;color:var(--l);padding:56px 0 30px;margin-top:clamp(64
 .wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:var(--v);color:var(--l);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:30}
 .wa svg{width:28px;height:28px}
 html{scroll-padding-top:74px}
-.fade{opacity:0;transform:translateY(22px);transition:opacity 1.3s ease-out,transform 1.3s ease-out}
+.fade{opacity:0;transform:translateY(12px);transition:opacity .5s ease-out,transform .5s ease-out}
 @media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
 .fade.on{opacity:1;transform:none}
 
@@ -162,15 +162,15 @@ html{scroll-padding-top:74px}
 .cam .ph{background:var(--s)}
 .cam h2 i{color:var(--v)}
 .hist{margin-top:22px}
-.hist p,.cv li{font-kerning:none;text-align:justify;hyphens:none;-webkit-hyphens:none}
+.hist p,.cv li{font-kerning:normal;text-align:justify;hyphens:none;-webkit-hyphens:none}
 .hist p+p{margin-top:16px}
 .hist b{color:var(--v);font-weight:700}
 .cv{list-style:none;margin-top:24px;display:grid;gap:10px}
 .cv li{position:relative;padding-left:22px;line-height:1.5}
 .cv li::before{content:"";position:absolute;left:0;top:.58em;width:7px;height:7px;border-radius:50%;background:var(--v)}
-@media(min-width:861px){.cam .ph{margin-top:11px;order:2}.cam .ph img{object-position:85% 50%}}
+@media(min-width:741px){.cam .ph{margin-top:11px;order:2}.cam .ph img{object-position:85% 50%}}
 @media(min-width:1120px){.cam .grid{grid-template-columns:671px 1fr;gap:48px}.hist p,.cv li{font-size:16px}}
-@media(max-width:860px){
+@media(max-width:740px){
   .cam .grid{grid-template-columns:1fr;gap:28px}
   .cam .ph{aspect-ratio:4/5;max-width:380px;width:100%}
   .cv li:nth-child(3),.cv li:nth-child(4){text-align:left}
@@ -182,25 +182,25 @@ button.btn{border:0;cursor:pointer;font-family:inherit;line-height:inherit}
 #historia:focus{outline:none}
 [hidden]{display:none!important}
 /* no computador: em Serviços e Sobre mim, a foto começa no título e termina na base do botão; no início, a foto é maior que o texto */
-@media(min-width:861px){
+@media(min-width:741px){
   .serv .gb,.sobre .grid{align-items:stretch}
   .serv .gb .ph,.sobre .ph{aspect-ratio:auto;height:auto;align-self:stretch}
   .serv .gb .ph{margin-top:5px}.sobre .ph{margin-top:11px}
   .hero h1{margin-bottom:27px}.hero .pts{margin-top:12px;gap:13px}.hero .ctas{margin-top:38px}
   .serv .gb .ph img{object-position:center 50%}
 }
-@media(max-width:860px){.hero h1{margin-bottom:11px}.hero .pts{margin-top:10px;gap:11px}.hero .ctas{margin-top:16px}}
-.hero .pts,.lista,.ft,.tem,nav,.btn{font-kerning:none}
+@media(max-width:740px){.hero h1{margin-bottom:11px}.hero .pts{margin-top:10px;gap:11px}.hero .ctas{margin-top:16px}}
+.hero .pts,.lista,.ft,.tem,nav,.btn{font-kerning:normal}
 .hero .pts li{text-wrap:balance}
 /* 2º bloco: frase justificada com o botão centralizado embaixo; os dois no meio da altura do texto da direita */
-@media(min-width:861px){
+@media(min-width:741px){
   .intro .txt{grid-template-rows:1fr auto auto 1fr;row-gap:0}
   .intro .txt .lead{grid-column:1;grid-row:2;font-size:min(25px,calc(2.45vw - 2.45px));text-align:justify;hyphens:none;-webkit-hyphens:none}
   .intro .txt>div:not(.mid-cta){grid-column:2;grid-row:1/5}
   .intro .txt>.mid-cta{grid-column:1;grid-row:3;justify-self:center;margin:34px 0 0}
   .intro .txt>svg{left:-108px!important;top:-84px!important}
 }
-@media(max-width:860px){.intro .txt>.mid-cta{margin-top:6px}}
+@media(max-width:740px){.intro .txt>.mid-cta{margin-top:6px}}
 .cta h2{font-size:clamp(34px,4.1vw,52px);line-height:1.15;text-wrap:balance}
 .cta-f{margin-top:16px;font-family:"Playfair Display",serif;font-size:clamp(18px,1.9vw,24px);line-height:1.4;text-wrap:balance;position:relative}
 @media(max-width:640px){.qb{display:none}}
@@ -223,8 +223,8 @@ header{background:var(--w)}
 main{--pg:calc(100vh - 75px);--pg:calc(100svh - 75px)}
 main>section{min-height:var(--pg);display:flex;align-items:center}
 main>section>.wrap{width:100%}
-@media(min-width:861px){main{--pg:max(calc(655px*var(--z,1)),min(92vh - 75px,820px))}main>section{padding:40px 0}.cam{padding:28px 0!important}.cam .cv{gap:6px;margin-top:18px}.cam .hist{margin-top:16px}.cam .hist p+p{margin-top:12px}.cam .fechar{margin-top:20px}}
-@media(max-width:860px){.areas{padding:40px 0}}
+@media(min-width:741px){main{--pg:max(calc(655px*var(--z,1)),min(92vh - 75px,820px))}main>section{padding:40px 0}.cam{padding:28px 0!important}.cam .cv{gap:6px;margin-top:18px}.cam .hist{margin-top:16px}.cam .hist p+p{margin-top:12px}.cam .fechar{margin-top:20px}}
+@media(max-width:740px){.areas{padding:40px 0}}
 /* em telas largas o conteúdo cresce por inteiro e ocupa as laterais */
 @media(min-width:1380px){:root{--z:1.1}}
 @media(min-width:1540px){:root{--larg:1180px}}
@@ -233,7 +233,7 @@ main>section>.wrap{width:100%}
 @media(min-width:1760px) and (min-height:920px){:root{--z:1.3}}
 main .wrap,footer .wrap{zoom:var(--z,1);max-width:var(--larg,1120px)}
 header .wrap{max-width:calc(var(--larg,1120px)*var(--z,1));padding:0 calc(22px*var(--z,1))}
-@media(max-width:860px){header .wrap{padding:0 22px}}
+@media(max-width:740px){header .wrap{padding:0 22px}}
 /* flor de lótus do logo, bem clara, nas laterais */
 .serv,.areas,.sobre,.duv{position:relative;overflow:hidden}
 main>section>.wrap{position:relative}
@@ -241,10 +241,10 @@ main>section>.wrap{position:relative}
 .p2{width:420px;height:420px;right:-150px;top:-130px;opacity:.07}
 .p5{width:520px;height:520px;left:-190px;bottom:-200px;color:var(--l);opacity:.07}
 .p6{width:460px;height:460px;left:-120px;bottom:-140px;opacity:.09}
-@media(max-width:860px){.p2,.p5,.p6{width:300px;height:300px}}
+@media(max-width:740px){.p2,.p5,.p6{width:300px;height:300px}}
 /* dúvidas em duas colunas no computador */
 .duv h2{margin-bottom:20px}
-@media(min-width:861px){.duv .wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:56px;align-items:start}.duv h2{margin:14px 0 0}.duv h2 i{display:block}}
+@media(min-width:741px){.duv .wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:56px;align-items:start}.duv h2{margin:14px 0 0}.duv h2 i{display:block}}
 .fim{position:relative;overflow:hidden;padding:0}
 .fim .wrap{max-width:none;padding:0}
 .cta{background:none;border-radius:0;padding:clamp(60px,8vw,100px) 24px;position:static}
@@ -252,22 +252,22 @@ main>section>.wrap{position:relative}
 footer{margin-top:0;background:var(--m);position:relative}
 .tb .dem li{text-wrap:balance}
 /* Início e Serviços: foto mais perto do texto (a coluna do texto tem a largura do título e a foto ocupa o resto) */
-@media(min-width:861px){.hero .grid{gap:34px}.serv .gb{gap:36px}}
+@media(min-width:741px){.hero .grid{gap:34px}.serv .gb{gap:36px}}
 @media(min-width:1180px){.hero .grid{grid-template-columns:592px 1fr;gap:34px}.hero .arch{max-width:none;aspect-ratio:auto;height:560px}.serv .gb{grid-template-columns:582px 1fr;gap:36px}}
 /* celular: a foto do início se ajusta à altura da tela para o texto e o botão caberem inteiros */
-@media(max-width:860px){.hero{padding:16px 0 20px}.hero .arch{width:clamp(130px,calc(100svh - 432px),270px)}}
+@media(max-width:740px){.hero{padding:16px 0 20px}.hero .arch{width:clamp(130px,calc(100svh - 432px),270px)}}
 /* botão flutuante no verde do WhatsApp */
 .wa{background:#25D366;color:#fff}
-@media(max-width:860px){.copy{padding-right:70px}}
-@media(min-width:861px){.cam .ph img{object-position:85% 12%}}
+@media(max-width:740px){.copy{padding-right:70px}}
+@media(min-width:741px){.cam .ph img{object-position:85% 12%}}
 /* chamada final mais baixa que as outras páginas: é só um convite curto */
 main>.fim{min-height:0;padding:0}
 .fim .cta{padding:clamp(52px,5.5vw,72px) 24px}
-@media(max-width:860px){.fim .petal{width:110px;height:110px}}
+@media(max-width:740px){.fim .petal{width:110px;height:110px}}
 /* página 2 com foto, no mesmo formato do Sobre mim */
 .nq{white-space:nowrap}
 .intro .ph img{object-position:center 30%}
-@media(min-width:861px){
+@media(min-width:741px){
   .intro .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:stretch}
   .intro .txt{display:block}
   .intro .txt .lead{font-size:26px;line-height:1.35;margin-bottom:24px;text-align:left;text-wrap:balance}
@@ -275,8 +275,8 @@ main>.fim{min-height:0;padding:0}
   .intro .txt>svg{left:-120px!important;top:-90px!important}
 }
 @media(min-width:1120px){.intro .wrap{grid-template-columns:671px 1fr;gap:48px}}
-@media(max-width:860px){.intro .wrap{display:grid;gap:28px}.intro .ph{order:-1;aspect-ratio:1/1;max-width:380px;width:100%}}
-@media(min-width:861px){main>.hero{padding:40px 0}.serv .gb .ph img{object-position:center 38%}}
+@media(max-width:740px){.intro .wrap{display:grid;gap:28px}.intro .ph{order:-1;aspect-ratio:1/1;max-width:380px;width:100%}}
+@media(min-width:741px){main>.hero{padding:40px 0}.serv .gb .ph img{object-position:center 38%}}
 /* pétalas inteiras nas laterais: nunca encostam no começo nem no fim da página, para não emendar com a seguinte */
 .intro{position:relative;overflow:hidden}
 .pet{display:none;width:clamp(105px,8.5vw,165px);height:clamp(105px,8.5vw,165px);opacity:.2}
@@ -291,16 +291,76 @@ main>.fim{min-height:0;padding:0}
 @media(max-width:1239px){.t6,.t7{display:block;width:64px;height:64px;top:auto;bottom:34px}.t6{left:4px}.t7{right:4px}}
 /* página 2: a foto fica mais em pé, para o rosto e o livro aparecerem */
 @media(min-width:1540px){.intro .wrap{grid-template-columns:1fr 392px}.intro .ph{min-height:500px}.intro .txt{align-self:center}.intro .txt .lead{font-size:31px}.intro .txt>div p{font-size:19px}}
-@media(max-width:860px){.intro .ph{aspect-ratio:4/5}}
+@media(max-width:740px){.intro .ph{aspect-ratio:4/5}}
 /* v60: página 2 com a foto à esquerda e o texto à direita, no computador */
-@media(min-width:861px){.intro .ph{order:-1}.intro .wrap{grid-template-columns:.8fr 1.2fr}}
+@media(min-width:741px){.intro .ph{order:-1}.intro .wrap{grid-template-columns:.8fr 1.2fr}}
 @media(min-width:1120px){.intro .wrap{grid-template-columns:1fr 671px}}
 @media(min-width:1540px){.intro .wrap{grid-template-columns:392px 1fr}}
 .t1{left:auto;right:4px;transform:rotate(24deg)}
 /* v61: celular. O Safari do iPhone mostra a página por trás da barra de baixo: a 1ª página vai até o fim da tela,
    e o conteúdo continua centralizado na parte livre (acima da barra) */
-@media(max-width:860px){
+@media(max-width:740px){
   main>.hero{min-height:calc(100lvh - 75px);align-items:flex-start}
   .hero>.wrap{min-height:calc(100svh - 111px);align-content:center}
   @supports(-webkit-touch-callout:none){main>.hero{min-height:calc(max(100lvh,100svh + 104px) - 75px)}}
 }
+/* v62: chamada final do tamanho das outras páginas, com letras maiores */
+main>.fim{min-height:var(--pg)}
+.fim .cta{padding:clamp(52px,5.5vw,72px) 24px}
+.fim .cta h2{font-size:clamp(44px,4.8vw,68px);line-height:1.12}
+.fim .cta-f{margin-top:26px;font-size:clamp(22px,2.3vw,30px)}
+.fim .btn{margin-top:42px!important;padding:17px 34px;font-size:17px}
+@media(min-width:1240px){.fim .pet{width:clamp(125px,10.5vw,200px);height:clamp(125px,10.5vw,200px)}.t6,.t7{top:calc(50% - 5.2vw)}.t6{left:1.5vw}.t7{right:1.5vw}}
+/* v62: no celular, texto alinhado à esquerda (justificado abria espaços entre as palavras)
+   e a mesma distância entre foto e texto em todas as páginas */
+@media(max-width:740px){
+  .intro .txt>div p,.sobre .grid>div>p,details p,.hist p,.cv li{text-align:left;text-wrap:pretty}
+  .serv .grid,.sobre .grid{gap:28px}
+}
+/* o sinal das dúvidas saía do lugar quando a pergunta tinha duas linhas */
+summary::after{align-self:flex-start}
+/* v62: fotos com cantos arredondados; em arco na página 2 (consultório) e no Sobre mim */
+.ph,.arch,.serv .ph,.sobre .ph,.areas .tb{border-radius:4px}
+.intro .ph,.sobre .ph{background:none}
+.intro .ph img,.sobre .ph img{border-radius:999px 999px 0 0}
+.intro .ph img{object-position:center 60%}
+/* v62: convite para o WhatsApp nas dúvidas: embaixo do título no computador, depois das perguntas no celular */
+.duv-wa{font-family:'Playfair Display',serif;font-size:19px;line-height:1.5;margin-top:28px;text-wrap:pretty}
+.duv-wa a{color:var(--v);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+@media(min-width:741px){
+  .duv .wrap{grid-template-rows:auto 1fr}
+  .duv .wrap>h2{grid-column:1;grid-row:1}
+  .duv .wrap>.duv-wa{grid-column:1;grid-row:2;align-self:start;margin-top:-30px;font-size:21px;max-width:300px}
+  .duv .wrap>div{grid-column:2;grid-row:1/3}
+}
+@media(max-width:740px){.p6{bottom:-235px}}
+/* v62: título do início sem itálico */
+.hero h1{font-style:normal;font-size:clamp(34px,4.1vw,51px)}
+@media(max-width:740px){.hero h1{font-size:min(30px,calc((100vw - 44px)/11.75))}}
+/* v62: frase da página 2 justificada no computador; em telas largas, a foto do Sobre mim fica estreita como a do consultório */
+@media(min-width:741px){.intro .txt{container-type:inline-size}.intro .txt .lead{text-align:justify;text-wrap:wrap;font-size:4.9cqi;line-height:1.3}}
+@media(min-width:1540px){.sobre .grid{grid-template-columns:1fr 392px}.sobre .grid>div>p{font-size:18px}.sobre .ph{min-height:488px}}
+/* v62: subtítulos sem itálico (só a cor destaca) e coluna do título das dúvidas centralizada */
+h2 i,.tb h3 i,.intro .lead{font-style:normal}
+.duv h2,.duv-wa{text-align:center}
+@media(min-width:741px){.duv .wrap>.duv-wa{justify-self:center}}
+/* v62: "Áreas e temas de atendimento" numa linha só, como os outros títulos (no celular quebra antes de "de atendimento") */
+.tb h3 i{display:inline-block;font-size:1em;line-height:inherit;margin-top:0}
+/* v62: títulos inteiros numa cor só, sem palavra em destaque: vinho nos fundos claros, linho no azul e no vinho */
+h2,.fim .cta h2{color:var(--v)}
+.sobre h2{color:var(--l)}
+h1 i,h2 i,.sobre h2 i,.cta h2 i,.tb h3 i{font-style:normal;color:inherit}
+/* v62: no celular e no tablet, áreas de toque maiores nas dúvidas e nos contatos do rodapé */
+@media(max-width:740px){
+  details{padding:0}summary{padding:20px 0}details[open]{padding-bottom:20px}details p{margin-top:-8px}
+  .ft ul{gap:0}.ft li{align-items:center}.ft li svg{margin-top:0}.ft li a{padding:10px 0}
+}
+/* v62: tablet em pé (741 a 999 px) com foto e texto lado a lado, como no computador, e texto à esquerda para não abrir espaços */
+@media(min-width:741px) and (max-width:999px){
+  .intro .txt>div p,.intro .txt .lead,.sobre .grid>div>p,.duv details p,.hist p,.cv li{text-align:left;text-wrap:pretty}
+  nav{gap:20px;font-size:13.5px}
+  .intro .wrap,.sobre .grid,.cam .grid{gap:36px}.duv .wrap{gap:36px}
+  .intro .wrap>.ph{aspect-ratio:4/5;height:auto;align-self:center}.duv .wrap>.duv-wa{margin-top:-12px}
+}
+/* celular: botão final numa linha só, também nas telas pequenas */
+@media(max-width:740px){.fim .btn{padding:15px 26px;font-size:16px}.serv .ph,.sobre .ph,.intro .ph,.cam .ph{margin-inline:auto}}
