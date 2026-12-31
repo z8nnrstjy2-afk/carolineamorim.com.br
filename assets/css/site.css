@@ -379,3 +379,5 @@ h1 i,h2 i,.sobre h2 i,.cta h2 i,.tb h3 i{font-style:normal;color:inherit}
 }
 /* v64: celular. O "pretty" do Safari encurtava todas as linhas e sobrava espaço à direita: agora cada linha enche até onde dá */
 @media(max-width:740px){.intro .txt>div p,.sobre .grid>div>p,.duv details p,.hist p,.cv li{text-wrap:wrap}}
+/* v66: celular. Chamada final com menos espaço em cima e embaixo (deixa de ocupar a tela inteira) */
+@media(max-width:740px){main>.fim{min-height:0}.fim .cta{padding:112px 24px 120px}}
