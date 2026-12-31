@@ -364,3 +364,10 @@ h1 i,h2 i,.sobre h2 i,.cta h2 i,.tb h3 i{font-style:normal;color:inherit}
 }
 /* celular: botão final numa linha só, também nas telas pequenas */
 @media(max-width:740px){.fim .btn{padding:15px 26px;font-size:16px}.serv .ph,.sobre .ph,.intro .ph,.cam .ph{margin-inline:auto}}
+/* v63: celular. Menos espaço embaixo do botão do início: a foto cresce para ocupar a sobra e a página termina
+   40 px depois da tela (com os 64 px da página 2, a foto do consultório não aparece atrás da barra do Safari) */
+@media(max-width:740px){
+  .hero .arch{width:clamp(130px,calc(100svh - 432px),min(330px,100%))}
+  main>.hero{min-height:calc(100svh - 75px)}
+  @supports(-webkit-touch-callout:none){main>.hero{min-height:calc(100svh - 35px)}}
+}
