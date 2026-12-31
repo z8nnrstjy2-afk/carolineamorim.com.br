@@ -371,3 +371,5 @@ h1 i,h2 i,.sobre h2 i,.cta h2 i,.tb h3 i{font-style:normal;color:inherit}
   main>.hero{min-height:calc(100svh - 75px)}
   @supports(-webkit-touch-callout:none){main>.hero{min-height:calc(100svh - 35px)}}
 }
+/* v64: celular. O "pretty" do Safari encurtava todas as linhas e sobrava espaço à direita: agora cada linha enche até onde dá */
+@media(max-width:740px){.intro .txt>div p,.sobre .grid>div>p,.duv details p,.hist p,.cv li{text-wrap:wrap}}
