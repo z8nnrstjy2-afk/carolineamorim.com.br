@@ -1,3 +1,9 @@
+/* fontes guardadas no próprio site */
+@font-face{font-family:'Lato';font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/lato-400.woff2) format('woff2')}
+@font-face{font-family:'Lato';font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/lato-700.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/playfair-display-400.woff2) format('woff2')}
+@font-face{font-family:'Gilda Display';font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/gilda-display-400.woff2) format('woff2')}
+@font-face{font-family:'Allura';font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/allura-400.woff2) format('woff2')}
 :root{--v:#7B2D35;--m:#1F2A44;--a:#D9A382;--o:#737552;--s:#A3A585;--l:#EAE2D8;--w:#F2F0EC;--t:#726866}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
